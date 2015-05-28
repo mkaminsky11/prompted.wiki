@@ -24,6 +24,8 @@ var terminal = prompted(document.getElementById("main"),{})[0];
 ```
 You can pass any single or array of dom elements, as well as [options](Options).
 
+***
+
 ##Read More
 + [Options](Options)
 + [Data](Data)
