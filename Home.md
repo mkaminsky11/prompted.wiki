@@ -1,10 +1,10 @@
 #PROMPTED
 
-Basics
-Data
-Commands
-Custom Commands
-Functions
-Nano
-Helper Functions
-How it Works
++ [Basics](Basics)
++ [Data](Data)
++ [Commands](Commands)
++ [Custom Commands](Custom)
++ [Functions](Functions)
++ [Nano](Nano)
++ [Helper Functions](Helper)
++ [How it Works](How)
