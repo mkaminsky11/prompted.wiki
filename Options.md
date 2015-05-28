@@ -47,3 +47,7 @@ A Linux terminal emulator written in Javascript.
 Support the project by starring us <a href='https://github.com/mkaminsky11/prompted'>here</a>
 Type "help" to see all of the available commands
 ```
+
+## Read More
++ [Data](Data)
++ [Commands](Commands)
