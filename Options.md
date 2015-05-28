@@ -48,6 +48,12 @@ Support the project by starring us <a href='https://github.com/mkaminsky11/promp
 Type "help" to see all of the available commands
 ```
 
+### disabledCommands
+A list of commands that are disabled. duh. Defaults to `[]`.
+
+## theme
+The theme of the editor. Defaults to `default`. For more information, see the section on [Themes](Themes)
+
 ***
 
 ## Read More
