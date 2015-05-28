@@ -41,15 +41,11 @@ This is a boolean, which, if set to `true`, will prevent the input from being ev
 ### introText
 This is displayed when the terminal initializes. It can have HTML. Defaults to
 ```
- ________  ________  ________  _____ ______   ________  _________  _______   ________
-|\   __  \|\   __  \|\   __  \|\   _ \  _   \|\   __  \|\___   ___\\  ___ \ |\   ___ \
-\ \  \|\  \ \  \|\  \ \  \|\  \ \  \\\__\ \  \ \  \|\  \|___ \  \_\ \   __/|\ \  \_|\ \
- \ \   ____\ \   _  _\ \  \\\  \ \  \\|__| \  \ \   ____\   \ \  \ \ \  \_|/_\ \  \ \\ \
-  \ \  \___|\ \  \\  \\ \  \\\  \ \  \    \ \  \ \  \___|    \ \  \ \ \  \_|\ \ \  \_\\ \
-   \ \__\    \ \__\\ _\\ \_______\ \__\    \ \__\ \__\        \ \__\ \ \_______\ \_______\
-    \|__|     \|__|\|__|\|_______|\|__|     \|__|\|__|         \|__|  \|_______|\|_______|
+<h2 style="margin:0">PROMPTED</h2>
+
 A Linux terminal emulator written in Javascript.
 Support the project by starring us <a href='https://github.com/mkaminsky11/prompted'>here</a>
+
 Type "help" to see all of the available commands
 ```
 
