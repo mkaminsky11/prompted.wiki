@@ -26,6 +26,6 @@ You can pass any single or array of dom elements, as well as [options](Options).
 
 ***
 
-##Read More
+## Read More
 + [Options](Options)
 + [Data](Data)
