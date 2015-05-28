@@ -6,6 +6,7 @@ Welcome to the [Prompted](https://github.com/mkaminsky11/prompted) wiki! Prompte
 
 + [Basics](Basics)
 + [Options](Options)
++ [Themes](Themes)
 + [Data](Data)
 + [Commands](Commands)
 + [Custom Commands](Custom-Commands)
@@ -13,3 +14,13 @@ Welcome to the [Prompted](https://github.com/mkaminsky11/prompted) wiki! Prompte
 + [Nano](Nano)
 + [Helper Functions](Helper-Functions)
 + [How it Works](How-it-Works)
+
+***
+
+### What still needs to be done
++ Functions to edit files
+ + rename
+ + write
+ + delete
+ + create
++ `cp`
