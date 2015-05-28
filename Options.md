@@ -5,6 +5,11 @@ var terminal = prompted(document.getElementById("main"),{
 })[0];
 ```
 
+All of the following can be modified by using, for example:
+```javascript
+terminal.prompt = "zsh>";
+```
+
 ### prompt
 This is the prompt at the beginning of each input line. For example, in
 ```shell
