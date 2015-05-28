@@ -26,3 +26,24 @@ This is a function which accepts 1 parameter: the value of the input. This funct
 }
 ...
 ```
+
+### afterInput
+This is exactly like [beforeInput](#beforeInput), but is called after the input is evaluated.
+
+### disable
+This is a boolean, which, if set to `true`, will prevent the input from being evaluated. [beforeInput](#beforeInput) and [afterInput](#afterInput) will still be called, however. Defaults to `false`.
+
+### introText
+This is displayed when the terminal initializes. It can have HTML. Defaults to
+```
+ ________  ________  ________  _____ ______   ________  _________  _______   ________
+|\   __  \|\   __  \|\   __  \|\   _ \  _   \|\   __  \|\___   ___\\  ___ \ |\   ___ \
+\ \  \|\  \ \  \|\  \ \  \|\  \ \  \\\__\ \  \ \  \|\  \|___ \  \_\ \   __/|\ \  \_|\ \
+ \ \   ____\ \   _  _\ \  \\\  \ \  \\|__| \  \ \   ____\   \ \  \ \ \  \_|/_\ \  \ \\ \
+  \ \  \___|\ \  \\  \\ \  \\\  \ \  \    \ \  \ \  \___|    \ \  \ \ \  \_|\ \ \  \_\\ \
+   \ \__\    \ \__\\ _\\ \_______\ \__\    \ \__\ \__\        \ \__\ \ \_______\ \_______\
+    \|__|     \|__|\|__|\|_______|\|__|     \|__|\|__|         \|__|  \|_______|\|_______|
+A Linux terminal emulator written in Javascript.
+Support the project by starring us <a href='https://github.com/mkaminsky11/prompted'>here</a>
+Type "help" to see all of the available commands
+```
