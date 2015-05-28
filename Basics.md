@@ -1,5 +1,3 @@
-# Basics
-
 ## Loading the files
 First CSS
 ```html
