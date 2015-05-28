@@ -25,3 +25,5 @@ Welcome to the [Prompted](https://github.com/mkaminsky11/prompted) wiki! Prompte
  + create
 + `cp`
 + url stuff
++ `find`
++ finish `nano`
