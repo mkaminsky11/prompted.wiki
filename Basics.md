@@ -9,7 +9,7 @@ Then JavaScript
 <script src="prompted/js/prompted.js"></script>
 ```
 
-## Creating the element(s)
+## Creating the element
 Make something to hold the terminal
 ```html
 <div id="main" style="position: absolute;top: 0;left: 0;width: 100%;height: 100%;">
@@ -17,12 +17,16 @@ Make something to hold the terminal
 ```
 
 ## Initialize!
-`prompted` will return an array of `_prompted` elements, even if you only pass one element as an argument.
 ```javascript
 //most basic initialization
-var terminal = prompted(document.getElementById("main"),{})[0];
+var terminal = prompted(document.getElementById("main"));
 ```
-You can pass any single or array of dom elements, as well as [options](Options).
+It is required that you pass a single dom element, and you can also pass [options](Options) like this:
+```javascript
+var terminal = prompted(document.getElementById("main"),{
+  //options go here
+});
+```
 
 ***
 
