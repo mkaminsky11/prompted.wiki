@@ -7,10 +7,20 @@ has the command `echo`, which is evaluated using `prompted.echo(val)`. Unless th
 rm -rf */ ---cleaned to---> */
 ```
 
-## help
-Lists all of the available commands in the array `prompted.commands`
+### help
+Lists all of the available commands in the array `prompted.commands`. Can also be called using `prompted.help(val)`, where the value of `val` doesn't matter.
 
-## history
-Lists the previous commands, stored in the array `prompted.commandHistory`
+### history
+Lists the previous commands, stored in the array `prompted.commandHistory`. Can also be called using `prompted.history(val)`, where the value of `val` doesn't matter.
 
-## mv
+### rm
+Removes the specified files and folders.
+```shell
+$ rm index.html
+$ rm *.js
+$ rm foo bar baz #will delete foo, bar, and baz
+```
+Can also be called using `prompted.rm(val)`, like:
+```javascript
+prompted.rm("foo bar baz");
+```
