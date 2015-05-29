@@ -7,7 +7,7 @@ When a theme is applied to a prompted terminal, the class `prompted-s-<theme nam
 }
 ```
 
-You can create your own themes by loading the CSS file and using `_prompted.setTheme(theme)`.
+You can create your own themes by loading the CSS file and using `prompted.setTheme(theme)`.
 
 
 ***
