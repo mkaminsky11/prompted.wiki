@@ -2,7 +2,7 @@ When you first use the `prompted` command, you can pass an object of options wit
 ```javascript
 var terminal = prompted(document.getElementById("main"),{
   //options go here
-})[0];
+});
 ```
 
 All of the following can be modified by using, for example:
