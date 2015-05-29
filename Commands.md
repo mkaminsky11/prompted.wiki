@@ -24,3 +24,32 @@ Can also be called using `prompted.rm(val)`, like:
 ```javascript
 prompted.rm("foo bar baz");
 ```
+### touch
+Creates the specified files.
+```shell
+$ touch index.html
+$ touch */index.js
+$ touch foo bar baz
+```
+Can also be called using `prompted.touch(val)`, like:
+```javascript
+prompted.touch("foo bar baz");
+```
+
+### mkdir
+Creates the specified folder.
+```shell
+$ touch test
+$ touch */lib
+$ touch foo bar baz
+```
+Can also be called using `prompted.mkdir(val)`, like:
+```javascript
+prompted.mkdir("foo bar baz");
+```
+
+### pwd
+Outputs `prompted.path`, the current working directory. Can also be called using `prompted.pwd(val)`, where the value of `val` doesn't matter.
+
+### clear
+Clears the terminal. Can also be called using `prompted.clear(val)`, where the value of `val` doesn't matter.
