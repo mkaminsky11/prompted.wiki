@@ -20,9 +20,6 @@ Welcome to the [Prompted](https://github.com/mkaminsky11/prompted) wiki! Prompte
 ### What still needs to be done
 + Functions to edit files
  + rename
- + write
- + delete
- + create
 + `cp`
 + url stuff
 + `find`
