@@ -1,0 +1,1 @@
+The purpose of a Linux terminal is to navigate a file tree. Although you can't create files in the same sense as a Linux machine, prompted gives you the ability to simulate a basic file structure.
