@@ -4,7 +4,7 @@ root@localhost# echo "hello"
 ```
 has the command `echo`, which is evaluated using `prompted.echo(val)`. Unless the command is located in the array `prompted.rawCommands`, the input is cleaned of the command itself and any tags.
 ```
-rm -rf */ ---cleaned to---> */
+rm -rf foo ---cleaned to---> foo
 ```
 
 ### help
