@@ -57,6 +57,6 @@ The theme of the editor. Defaults to `default`. For more information, see the se
 
 ***
 
-## Read More
+### Read More
 + [Data](Data)
 + [Commands](Commands)
