@@ -7,10 +7,10 @@ has the command `echo`, which is evaluated using `prompted.echo(val)`. Unless th
 rm -rf */ ---cleaned to---> */
 ```
 
-## prompted.help(val)
+## help
 Lists all of the available commands in the array `prompted.commands`
 
-## prompted.history(val)
+## history
 Lists the previous commands, stored in the array `prompted.commandHistory`
 
 ## mv
