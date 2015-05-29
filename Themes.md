@@ -2,7 +2,7 @@ Themes are used to decorate the terminal. The default theme is `default`, and th
 
 When a theme is applied to a prompted terminal, the class `prompted-s-<theme name>` is applied. So, for example, the default is `prompted-s-default`. To style this, `prompted-default.css` has styles like:
 ```css
-.prompted-s-default pre{
+.prompted-s-default {
   /* styles go here */
 }
 ```
