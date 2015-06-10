@@ -50,7 +50,7 @@ var terminal = new prompted(document.getElementById("main"),{
 If you want to load into a path after the `prompted` element has been created, use this. If you want to load it into `/`, use `""` for `path`. If you want to load it into, for example, `~/foo/bar`, use `"~/foo/bar"`.
 
 ```javascript
-terminal.readTree([
+prompted.readTree([
     {
         file: true,
         path: "index.html",
@@ -62,41 +62,41 @@ terminal.readTree([
 ### prompted.REMOVE(path)
 Remove the give file(s).
 ```javascript
-terminal.REMOVE("index.html");
-terminal.REMOVE("*.js");
-terminal.REMOVE("test.css style.css");
+prompted.REMOVE("index.html");
+prompted.REMOVE("*.js");
+prompted.REMOVE("test.css style.css");
 ```
 Returns the deleted files.
 
 ## prompted.CREATE(path, folder[, contents])
 Creates files or folders. Contents can be specified.
 ```javascript
-terminal.CREATE("/foo", true, {});
-terminal.CREATE("index.html", false);
+prompted.CREATE("/foo", true, {});
+prompted.CREATE("index.html", false);
 ```
 Returns the created files.
 
 ### prompted.FIND(path);
 Returns matching files.
 ```javascript
-terminal.FIND("*.html");
+prompted.FIND("*.html");
 ```
 
 ### prompted.WRITE(path, contents)
 Writes to **FILES ONLY**.
 ```javascript
-terminal.WRITE("*.html", "<h1>hi</h1>");
+prompted.WRITE("*.html", "<h1>hi</h1>");
 ```
 Returns the written files.
 
 ### prompted.READ(path)
 Returns the contents of matching **FILES** as an array.
 ```javascript
-terminal.READ("*.html")
+prompted.READ("*.html")
 ```
 
 ### prompted.exists(path)
 Returns `true` if a file exists that matches the input.
 ```javascript
-terminal.exists("*.html");
+prompted.exists("*.html");
 ```
