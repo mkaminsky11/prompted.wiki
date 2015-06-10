@@ -10,8 +10,15 @@ rm -rf foo ---cleaned to---> foo
 ### help
 Lists all of the available commands in the array `prompted.commands`. Can also be called using `prompted.help(val)`, where the value of `val` doesn't matter.
 
+```javascript
+prompted.help("whatever");
+```
+
 ### history
 Lists the previous commands, stored in the array `prompted.commandHistory`. Can also be called using `prompted.history(val)`, where the value of `val` doesn't matter.
+
+```javascript
+prompted.history("whatever");
 
 ### rm
 Removes the specified files and folders.
@@ -49,7 +56,52 @@ prompted.mkdir("foo bar baz");
 ```
 
 ### pwd
-Outputs `prompted.path`, the current working directory. Can also be called using `prompted.pwd(val)`, where the value of `val` doesn't matter.
+Outputs `prompted.path`, the current working directory. Can also be called using 
+`prompted.pwd(val)`, where the value of `val` doesn't matter.
+
+```javascript
+prompted.pwd("whatever");
+```
 
 ### clear
 Clears the terminal. Can also be called using `prompted.clear(val)`, where the value of `val` doesn't matter.
+
+```javascript
+prompted.clear("whatever");
+```
+
+### cat
+Outputs the contents of files that match the input.
+```shell
+$ cat *.html
+$ cat test.js
+```
+Can also be used like `prompted.cat(val)`.
+```javascript
+prompted.cat("index.html");
+prompted.cat("index.html test.html");
+```
+
+### ls
+Lists all of the files in the matching folder.
+```shell
+$ ls
+$ ls foo
+$ ls *
+```
+Can also be used with `prompted.ls(val)`.
+```javascript
+prompted.ls("");
+prompted.ls("*");
+```
+
+### cd
+Changes the working directory.
+```shell
+$ cd /foo
+$ cd /
+```
+Can also be used with `prompted.cd(val)`.
+```javascript
+prompted.cd("/");
+```
