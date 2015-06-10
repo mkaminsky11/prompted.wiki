@@ -4,7 +4,7 @@
 
 Welcome to the [Prompted](https://github.com/mkaminsky11/prompted) wiki! Prompted is a JavaScript library that emulates a Linux terminal. Major usage documentation can be found here.
 
-+ [Basics](Basics)
++ **[Basics](Basics)** `<--look at this first`
 + [Options](Options)
 + [Themes](Themes)
 + [Data](Data)
