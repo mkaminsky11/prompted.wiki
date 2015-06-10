@@ -10,17 +10,17 @@ All of the following can be modified by using, for example:
 terminal.prompt = "zsh>";
 ```
 
-### prompt
+### prompted.prompt
 This is the prompt at the beginning of each input line. For example, in
 ```shell
 $ rm -rf /
 ```
 `$` is the prompt. By default, it is `root@localhost`. You know, for fun.
 
-### path
+### prompted.path
 This is the initial working directory. By default, it is `/`.
 
-### beforeInput
+### prompted.beforeInput
 This is a function which accepts 1 parameter: the value of the input. This function is called before the function is actually executed.
 ```javascript
 ...
@@ -32,13 +32,13 @@ This is a function which accepts 1 parameter: the value of the input. This funct
 ...
 ```
 
-### afterInput
+### prompted.afterInput
 This is exactly like [beforeInput](#beforeInput), but is called after the input is evaluated.
 
-### disable
+### prompted.disable
 This is a boolean, which, if set to `true`, will prevent the input from being evaluated. [beforeInput](#beforeInput) and [afterInput](#afterInput) will still be called, however. Defaults to `false`.
 
-### introText
+### prompted.introText
 This is displayed when the terminal initializes. It can have HTML. Defaults to
 ```
 <h2 style="margin:0">PROMPTED</h2>
@@ -49,10 +49,10 @@ Support the project by starring us <a href='https://github.com/mkaminsky11/promp
 Type "help" to see all of the available commands
 ```
 
-### disabledCommands
+### prompted.disabledCommands
 A list of commands that are disabled. duh. Defaults to `[]`.
 
-## theme
+### prompted.theme
 The theme of the editor. Defaults to `default`. For more information, see the section on [Themes](Themes)
 
 ***
