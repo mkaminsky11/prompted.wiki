@@ -11,9 +11,9 @@ Welcome to the [Prompted](https://github.com/mkaminsky11/prompted) wiki! Prompte
 + [Commands](Commands)
 + [Custom Commands](Custom-Commands)
 + [Functions](Functions)
++ [Autocomplete](Autocomplete)
 + [Nano](Nano)
 + [Helper Functions](Helper-Functions)
-+ [How it Works](How-it-Works)
 
 ***
 
