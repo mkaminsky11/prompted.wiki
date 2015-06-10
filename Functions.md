@@ -1,0 +1,1 @@
+These are functions which can be used to manipulate a `prompted` object.
